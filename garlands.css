@@ -1,0 +1,43 @@
+.garland {
+    position: fixed;
+    top: -10px;
+    left: 0;
+    width: 100%;
+    display: flex;
+    justify-content: space-around;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    pointer-events: none; /* Allows clicking buttons/links behind the lights */
+    z-index: 9999;
+}
+
+.garland li {
+    width: 12px;
+    height: 24px;
+    border-radius: 50%;
+    animation: flash 1.5s infinite alternate;
+}
+
+/* Alternating colors and blink timings */
+.garland li:nth-child(odd) {
+    background: #ff2a2a;
+    box-shadow: 0 4px 15px #ff2a2a;
+}
+
+.garland li:nth-child(even) {
+    background: #00e676;
+    box-shadow: 0 4px 15px #00e676;
+    animation-delay: 0.7s;
+}
+
+.garland li:nth-child(3n) {
+    background: #ffea00;
+    box-shadow: 0 4px 15px #ffea00;
+    animation-delay: 1.1s;
+}
+
+@keyframes flash {
+    0% { opacity: 0.4; transform: scale(0.95); }
+    100% { opacity: 1; transform: scale(1.05); }
+}
