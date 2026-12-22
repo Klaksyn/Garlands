@@ -9,8 +9,8 @@
 1. Подключите CSS и JS файлы, затем инициализируйте класс `Garlands`:
 
 ```
-<link href="{{ asset('addons/garlands/garlands.css') }}" rel="stylesheet">
-<script src="{{ asset('addons/garlands/Garlands.js') }}"></script>
+<link href="path/to/css" rel="stylesheet">
+<script src="path/to/js"></script>
 
 <script>
     const garlands = new Garlands(15, 15, 25);

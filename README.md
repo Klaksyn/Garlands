@@ -9,8 +9,8 @@ Simple garlands for your web page
 1. Include the CSS and JS files, then initialize the `Garlands` class:
 
 ```
-<link href="{{ asset('addons/garlands/garlands.css') }}" rel="stylesheet" >
-<script src="{{ asset('addons/garlands/Garlands.js') }}"></script>
+<link href="path/to/css" rel="stylesheet">
+<script src="path/to/js"></script>
 
 <script>
     const garlands = new Garlands(15, 15, 25);
